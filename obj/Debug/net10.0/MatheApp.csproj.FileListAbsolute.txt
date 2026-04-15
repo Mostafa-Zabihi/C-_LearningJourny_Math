@@ -1,0 +1,15 @@
+E:\programming\CSharpLernen\MatheApp\bin\Debug\net10.0\MatheApp.exe
+E:\programming\CSharpLernen\MatheApp\bin\Debug\net10.0\MatheApp.deps.json
+E:\programming\CSharpLernen\MatheApp\bin\Debug\net10.0\MatheApp.runtimeconfig.json
+E:\programming\CSharpLernen\MatheApp\bin\Debug\net10.0\MatheApp.dll
+E:\programming\CSharpLernen\MatheApp\bin\Debug\net10.0\MatheApp.pdb
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\MatheApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\MatheApp.AssemblyInfoInputs.cache
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\MatheApp.AssemblyInfo.cs
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\MatheApp.csproj.CoreCompileInputs.cache
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\MatheApp.sourcelink.json
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\MatheApp.dll
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\refint\MatheApp.dll
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\MatheApp.pdb
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\MatheApp.genruntimeconfig.cache
+E:\programming\CSharpLernen\MatheApp\obj\Debug\net10.0\ref\MatheApp.dll
